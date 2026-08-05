@@ -32,3 +32,4 @@ ENV/
 # IDE / Editor configs
 .vscode/
 .idea/
+.antigravity/

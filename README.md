@@ -1,6 +1,6 @@
 # 3D Model NURBS Collection (`3dmodel-nurb`)
 
-A collection of 3D-printable NURBS parametric models designed using [nurb](https://github.com/nurb-cad/nurb). Each model is authored as a Python function, allowing real-time parametric visualization, printability checking, and multi-format export.
+A collection of 3D-printable NURBS parametric models designed using [nurb](https://github.com/Shpigford/nurb). Each model is authored as a Python function, allowing real-time parametric visualization, printability checking, and multi-format export.
 
 ---
 
