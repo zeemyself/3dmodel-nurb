@@ -1,0 +1,51 @@
+# Measurements for GoPro Mount on Ring Light (Cold Shoe Base + GoPro 3-Prong Mount)
+
+[shoe_foot_width]
+value = 18.2
+unit = "mm"
+how = "ISO 518 cold shoe standard foot width (18.0 - 18.5mm)"
+
+[shoe_foot_length]
+value = 18.0
+unit = "mm"
+how = "ISO 518 standard accessory shoe length"
+
+[shoe_foot_thickness]
+value = 1.8
+unit = "mm"
+how = "ISO 518 cold shoe flange thickness (1.5 - 2.0mm)"
+
+[shoe_stem_width]
+value = 11.5
+unit = "mm"
+how = "ISO 518 shoe neck clearance (receiver opening ~12.2mm)"
+
+[shoe_stem_height]
+value = 2.5
+unit = "mm"
+how = "ISO 518 shoe rail lip vertical clearance"
+
+[gopro_prong_thickness]
+value = 3.0
+unit = "mm"
+how = "GoPro standard finger / prong tab thickness"
+
+[gopro_gap_width]
+value = 3.15
+unit = "mm"
+how = "GoPro standard prong slot clearance for 3.0mm camera fingers"
+
+[gopro_pin_hole_diameter]
+value = 5.2
+unit = "mm"
+how = "GoPro standard M5 thumbscrew / bolt through-hole clearance"
+
+[gopro_nut_hex_width]
+value = 8.1
+unit = "mm"
+how = "Standard M5 acorn / hex nut across-flats width (8.0mm nominal)"
+
+[gopro_nut_depth]
+value = 4.5
+unit = "mm"
+how = "Standard M5 acorn / hex nut recess pocket depth"

@@ -16,6 +16,10 @@ Each 3D model resides in its own isolated folder at the repository root:
 │   └── parts/
 │       ├── s_hook.py     # Python part geometry & parameters
 │       └── s_hook.md     # Design notes & decision card
+├── gopro_ringlight_mount/ # GoPro mount on ring light base
+│   └── parts/
+│       ├── gopro_mount.py
+│       └── gopro_mount.md
 └── pole_shield/          # Pole shield mount model
     └── parts/
         ├── pole_shield.py
@@ -42,6 +46,7 @@ pip install nurb
 
 | Model Folder | Part Name | Description |
 | :--- | :--- | :--- |
+| [`gopro_ringlight_mount/`](gopro_ringlight_mount/) | `gopro_mount` | GoPro 3-prong mount adapter for LED ring light base |
 | [`pole_shield/`](pole_shield/) | `pole_shield` | Protective shield / mounting bracket assembly |
 | [`S_Hook/`](S_Hook/) | `s_hook` | Parametric S-Hook utility connector |
 
