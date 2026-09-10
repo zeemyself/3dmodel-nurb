@@ -28,6 +28,7 @@ ENV/
 
 # CAD / nurb generated build artifacts
 **/build/
+*.log
 
 # IDE / Editor configs
 .vscode/
