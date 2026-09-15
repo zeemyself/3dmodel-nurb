@@ -1,0 +1,17 @@
+# Measurements for Pepsi Paper Cup Storage
+
+[cup_top_diameter]
+value = 80.0
+unit = "mm"
+how = "User stated diameter 8cm (80mm)"
+
+[cup_height]
+value = 130.0
+unit = "mm"
+how = "User stated height 13cm (130mm)"
+
+[cup_bottom_diameter]
+value = 55.0
+unit = "mm"
+how = "Estimated standard tapered paper cup base (~53-56mm)"
+provisional = true
