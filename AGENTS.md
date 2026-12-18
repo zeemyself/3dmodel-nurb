@@ -4,7 +4,7 @@ This repository (`3dmodel-nurb`) contains individual 3D NURBS modeling projects.
 
 ## Structure
 
-Each 3D model has its own dedicated folder in the root directory (for example: `pole_shield/`, `sukumizu/`, `S_Hook/`).
+Each 3D model has its own dedicated folder in the root directory (for example: `model_a/`, `model_b/`).
 
 ## Agent Instructions
 

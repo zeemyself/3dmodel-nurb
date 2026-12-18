@@ -12,22 +12,14 @@ Each 3D model resides in its own isolated folder at the repository root:
 3dmodel-nurb/
 ├── AGENTS.md             # Project guidelines & agent instructions
 ├── README.md             # Repository documentation
-├── S_Hook/               # Parametric S-Hook model
+├── model_a/              # One model per folder
 │   └── parts/
-│       ├── s_hook.py     # Python part geometry & parameters
-│       └── s_hook.md     # Design notes & decision card
-├── gopro_ringlight_mount/ # GoPro mount on ring light base
-│   └── parts/
-│       ├── gopro_mount.py
-│       └── gopro_mount.md
-├── moon/                 # Parametric crescent moon / ring segment
-│   └── parts/
-│       ├── moon.py
-│       └── moon.md
-└── pole_shield/          # Pole shield mount model
+│       ├── model_a.py    # Python part geometry & parameters
+│       └── model_a.md    # Design notes & decision card
+└── model_b/
     └── parts/
-        ├── pole_shield.py
-        └── pole_shield.md
+        ├── model_b.py
+        └── model_b.md
 ```
 
 ---
@@ -46,23 +38,12 @@ pip install nurb
 
 ---
 
-## 📦 Existing Models
-
-| Model Folder | Part Name | Description |
-| :--- | :--- | :--- |
-| [`gopro_ringlight_mount/`](gopro_ringlight_mount/) | `gopro_mount` | GoPro 3-prong mount adapter for LED ring light base |
-| [`moon/`](moon/) | `moon` | Parametric crescent moon / curved ring segment |
-| [`pole_shield/`](pole_shield/) | `pole_shield` | Protective shield / mounting bracket assembly |
-| [`S_Hook/`](S_Hook/) | `s_hook` | Parametric S-Hook utility connector |
-
----
-
 ## 🚀 Usage & Workflow
 
 Navigate into any model directory to work with that specific part:
 
 ```bash
-cd pole_shield
+cd model_a
 ```
 
 ### Common Commands
